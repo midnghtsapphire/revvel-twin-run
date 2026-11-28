@@ -1,6 +1,9 @@
 name: Revvel Twin Run
 description: Run Fable / Opus / Grok twins or a trio. Cheap uses DeepSeek + a free seat when OpenRouter is set.
 author: midnghtsapphire
+branding:
+  icon: users
+  color: purple
 inputs:
   prompt:
     description: Prompt. WR lines (spend / uncensored / pair) are parsed out of this text.
